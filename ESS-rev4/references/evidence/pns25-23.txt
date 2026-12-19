@@ -1,0 +1,78 @@
+NOUS41 KWBC 141400 
+PNSWSH 
+ 
+Public Information Statement 25-23 
+National Weather Service Headquarters Silver Spring MD  
+1000 AM EDT Mon Apr 14 2025 
+  
+To:      Subscribers: 
+         -NOAA Weather Wire Service 
+         -Emergency Managers Weather Information Network 
+         -NOAAPort 
+         Other NWS Partners, Users and Employees 
+ 
+From:    Daryl Kleist 
+         Acting Chief, Model Dynamics and Coupling Group       
+         Modeling and Data Assimilation Branch 
+         NCEP/Environmental Modeling Center 
+ 
+Subject: Soliciting Comments through May 14, 2025 on the  
+Proposed Upgrade of the Global Forecast System (GFS) to Version  
+16.4.0 
+ 
+NWS is soliciting comments through May 14, 2025, on a proposed  
+upgrade of the operational GFS to version 16.4.0. 
+ 
+The proposed upgrade includes the following changes in the  
+Global Data Assimilation System (GDAS) to improve analysis and  
+forecast skill through the addition of new observations.    
+ 
+- Conventional observations: 
+* Enable assimilation of WindBorne balloon-based in situ  
+observations 
+* Enable assimilation of saildrone observations 
+ 
+- Retrieved ozone from satellite: 
+* Assimilate ozone retrieval from NOAA-19 Ozone Mapper and  
+Profiler Suite (OMPS) 
+ 
+- Global Navigation Satellite System (GNSS) radio occultation  
+observations: 
+* Assimilation of observations from the Sentinel-6 satellite 
+* Modification to observation error model 
+ 
+- Satellite radiances: 
+* Enable Global Precipitation Measurement Mission (GPM)  
+Microwave Imager (GMI) radiance assimilation 
+ 
+- Bug fixes: 
+* Fix to address a bias in ship pressure observations 
+* Jacobian check to improve minimization 
+ 
+- Preparation for upcoming observations: 
+* Meteorological Operational satellite-Second Generation 
+  (Metop-SG): 
+** Infrared Atmospheric Sounding Interferometer-New Generation  
+(IASI-NG) 
+** Microwave Sounder (MWS) 
+* Geostationary Operational Environmental Satellite 19 
+  (GOES-19): 
+** Clear Sky Radiances (CSR) 
+ 
+Please submit comments, questions, or requests on the proposed  
+upgrade to: 
+ 
+Daryl Kleist 
+Acting Chief, Model Dynamics and Coupling Group 
+Modeling and Data Assimilation Branch 
+NCEP/Environmental Modeling Center 
+daryl.kleist@noaa.gov 
+301-683-3942 
+ 
+National Public Information Statements are online at: 
+ 
+https://www.weather.gov/notification 
+ 
+NNNN 
+ 
+ 

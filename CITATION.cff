@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset and its software, please cite this deposit."
+type: dataset
+title: "How fixed delays and archive timestamps change GFS cloud inputs in historical forecast replay: data and code"
+version: "0.3.0-draft"
+doi: "[DOI]"
+authors:
+  - given-names: Leonardo
+    family-names: Bertolucci
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0005-1247-6422"
+    email: leonardobertolucci1027@gmail.com
+abstract: >-
+  Archive evidence, a full case table and analysis software for a comparison of fixed
+  post-initialization delays with a gate based on current archive timestamps when replaying
+  U.S. Global Forecast System (GFS) forecasts. The panel has 1,920 target-lead cases on 24 dates
+  with instantaneous total cloud cover at 18 grid nodes. The package contains saved archive
+  listings, index files, GRIB2 byte ranges with receipts, decoded node values, the case table with
+  Policy A, B and C and fixed-delay selections and archive timestamps, and scripts that reproduce
+  every number and figure of the associated article offline. Archive timestamps describe current
+  objects, not historical delivery.
+keywords:
+  - Global Forecast System
+  - total cloud cover
+  - forecast archives
+  - historical replay
+  - forecast vintage
+  - archive timestamps
+license: CC-BY-4.0

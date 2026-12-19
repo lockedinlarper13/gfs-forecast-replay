@@ -1,0 +1,53 @@
+check,independent,rev4_analysis,match
+curve 150: newer/older,"(571, 0)","(571, 0)",PASS
+curve 155: newer/older,"(379, 0)","(379, 0)",PASS
+curve 160: newer/older,"(379, 0)","(379, 0)",PASS
+curve 165: newer/older,"(379, 0)","(379, 0)",PASS
+curve 170: newer/older,"(379, 0)","(379, 0)",PASS
+curve 175: newer/older,"(379, 0)","(379, 0)",PASS
+curve 180: newer/older,"(379, 0)","(379, 0)",PASS
+curve 185: newer/older,"(187, 0)","(187, 0)",PASS
+curve 190: newer/older,"(187, 0)","(187, 0)",PASS
+curve 195: newer/older,"(187, 0)","(187, 0)",PASS
+curve 200: newer/older,"(187, 0)","(187, 0)",PASS
+curve 205: newer/older,"(187, 0)","(187, 0)",PASS
+curve 210: newer/older,"(187, 0)","(187, 0)",PASS
+curve 215: newer/older,"(5, 10)","(5, 10)",PASS
+curve 220: newer/older,"(5, 10)","(5, 10)",PASS
+curve 225: newer/older,"(5, 10)","(5, 10)",PASS
+curve 230: newer/older,"(5, 10)","(5, 10)",PASS
+curve 235: newer/older,"(5, 10)","(5, 10)",PASS
+curve 240: newer/older,"(5, 10)","(5, 10)",PASS
+curve 245: newer/older,"(2, 199)","(2, 199)",PASS
+curve 250: newer/older,"(2, 199)","(2, 199)",PASS
+curve 255: newer/older,"(2, 199)","(2, 199)",PASS
+curve 260: newer/older,"(2, 199)","(2, 199)",PASS
+curve 265: newer/older,"(2, 199)","(2, 199)",PASS
+curve 270: newer/older,"(2, 199)","(2, 199)",PASS
+curve 275: newer/older,"(1, 294)","(1, 294)",PASS
+curve 280: newer/older,"(1, 294)","(1, 294)",PASS
+curve 285: newer/older,"(1, 294)","(1, 294)",PASS
+curve 290: newer/older,"(1, 294)","(1, 294)",PASS
+curve 295: newer/older,"(1, 294)","(1, 294)",PASS
+curve 300: newer/older,"(1, 294)","(1, 294)",PASS
+Policy A changed,1339,1339,PASS
+Policy C changed,6,6,PASS
+objects,1728,1728,PASS
+object offset median,217.483333333,217.483333333,PASS
+object offset min/max,"(208.05, 313.133333333)","(208.05, 313.133333333)",PASS
+objects <=210 / >240,"(31, 13)","(31, 13)",PASS
+case gate median,215.291666667,215.291666667,PASS
+uniform-offset best integer delay,215,215,PASS
+uniform-offset % at 180/210/240,"(10.508615451, 2.192257427, 6.799182581)","(10.508615451, 2.192257427, 6.799182581)",PASS
+180: distinct comparisons,194,194,PASS
+180: median case-mean (2 dp),6.33,6.33,PASS
+180: >=10 pp comparisons,32,32,PASS
+"180: node rows, >=50 pp rows, max","(5238, 194, 95.5)","(5238, 194, 95.5)",PASS
+210: distinct comparisons,184,184,PASS
+210: median case-mean (2 dp),6.41,6.41,PASS
+210: >=10 pp comparisons,32,32,PASS
+"210: node rows, >=50 pp rows, max","(4986, 188, 95.5)","(4986, 188, 95.5)",PASS
+240: distinct comparisons,14,14,PASS
+240: median case-mean (2 dp),5.39,5.39,PASS
+240: >=10 pp comparisons,0,0,PASS
+"240: node rows, >=50 pp rows, max","(378, 11, 94.0)","(378, 11, 94.0)",PASS
